@@ -85,22 +85,6 @@ Virtual Camera** as the camera in Zoom, Meet, Teams, or Discord.
 If no virtual-camera backend is installed, the app falls back to preview mode
 instead of crashing.
 
-## Change a meme
-
-Replace the matching file in `assets/`. For example, replace `heart.jpeg` with
-`heart.png` or `heart.gif`. PNG, JPEG, and animated GIF files are supported,
-including transparency and GIF frame timing.
-
-The asset stems are:
-
-```text
-time_out, heart, cover_nose, crashing_out, dance, nose_closed, flirty,
-hand_up, tongue_out, open_mouth, disgusted, talking_to_wall, suspicious, spin
-```
-
-Files may have a prefix, so `my_heart.gif` still matches the `heart` reaction.
-A missing asset displays a red placeholder instead of stopping the app.
-
 ## How it works
 
 MediaPipe tracks face landmarks and blendshapes, both hands, and upper-body
@@ -111,3 +95,6 @@ to the detected face.
 
 The main tuning sections in `express_yourself.py` are `POSES`, `Z`, `FLOOR`,
 `ARM`, and `decide()`.
+
+<img width="1591" height="880" alt="image" src="https://github.com/user-attachments/assets/8b52e54d-25e0-421a-bff0-c42e155b6f35" />
+
